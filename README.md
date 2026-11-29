@@ -4,6 +4,6 @@
 - 🛜 My biggest project currently is Access which is currently being worked on.
 - ❔ Please feel free to contact me to ask questions about my work.
 - 📫 How to reach me:
-- Email: cameronsh9421@proton.me
-- Phone Number: (250) 253-9421
+  - Email: cameronsh9421@proton.me
+  - Phone Number: (250) 253-9421
 - Pronouns: He/Him
